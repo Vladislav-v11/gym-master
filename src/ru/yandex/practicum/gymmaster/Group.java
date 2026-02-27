@@ -27,4 +27,11 @@ public class Group {
         return duration;
     }
 
+    @Override
+    public String toString() {
+        return "Group{" +
+                "duration=" + duration +
+                ", title='" + title + '\'' +
+                '}';
+    }
 }
